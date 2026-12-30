@@ -1,0 +1,34 @@
+# General
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Backend
+job-application-tracker/target/
+
+# Frontend
+job-application-tracker-frontend/node_modules/
+job-application-tracker-frontend/dist/
+job-application-tracker-frontend/*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+application-local.properties
+
+# Local database files and credential material
+*.sql
+*.dump
+*.db
+*.pem
+*.key
